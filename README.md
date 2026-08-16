@@ -21,4 +21,4 @@ Pure HTML / CSS / JavaScript — no build step. Deployable on any static host.
 
 Golden Trinity Jewellers
 1 B Block, Raksha Vihar Colony Gate, Near Shyam Nagar Chowki, Shyam Nagar, Kanpur — 208013
-Phone: 070077 02148
+Phone: +91 70077 02148
